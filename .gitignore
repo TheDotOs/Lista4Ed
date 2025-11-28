@@ -1,0 +1,18 @@
+# Ambiente virtual
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Arquivos gerados
+*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
