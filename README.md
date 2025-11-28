@@ -199,8 +199,6 @@ python visualizations.py
 
 ---
 
-## 📊 Visualizações Gráficas (1,0)
-
 ### Visualizações Geradas
 
 O script `visualizations.py` gera 5 imagens PNG:
@@ -284,63 +282,6 @@ As imagens serão salvas na pasta `Ed/`.
 
 ---
 
-## 👨‍💻 Estrutura de Dados Utilizadas
-
-### No Algoritmo
-
-1. **Listas:** Armazenar vizinhos e histórico
-2. **Tuplas:** Representar estados (imutáveis)
-3. **Dicionários:** Mapeamentos em problemas específicos
-
-### Nos Exemplos
-
-- **N-Rainhas:** Lista representando posições das rainhas
-- **TSP:** Lista representando ordem de visita das cidades
-- **Otimização 2D:** Tuplas (x, y) para coordenadas
-
----
-
-## 🎓 Uso na Apresentação
-
-### Roteiro Sugerido (10-15 minutos)
-
-1. **Introdução (2 min)**
-   - Definição e analogia da montanha
-   - Mostrar diagrama de fluxo (concepts.png)
-
-2. **Potencialidades (2 min)**
-   - Destacar simplicidade e eficiência
-   - Mencionar aplicações práticas
-
-3. **Limitações (2 min)**
-   - Explicar máximos locais com visualization
-   - Mostrar diferença entre função simples e complexa
-
-4. **Demonstração Prática (3 min)**
-   - Executar `python examples.py` ao vivo
-   - Mostrar resultado do N-Rainhas no terminal
-
-5. **Visualizações (2 min)**
-   - Apresentar as 5 imagens geradas
-   - Explicar convergência e trajetórias
-
-6. **Comparação de Variantes (1 min)**
-   - Mostrar comparison.png
-   - Explicar diferenças
-
-7. **Perguntas (1-2 min)**
-
----
-
-## ✅ Checklist da Apresentação
-
-- [x] Definição e objetivos (2,0 pontos)
-- [x] Potencialidades (2,0 pontos)
-- [x] Limitações (2,0 pontos)
-- [x] Código funcionando (3,0 pontos)
-- [x] Visualização gráfica (1,0 ponto)
-
-**Total: 10,0 pontos** ✨
 
 ---
 
